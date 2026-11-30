@@ -56,13 +56,17 @@ type LinkLabelKey =
   | 'featuredQuickLinkGithubApp'
   | 'featuredQuickLinkGithubWeb';
 
-type ProjectId = 'changa' | 'rize' | 'tierradentro' | 'matchpoint' | 'miralab';
+type ProjectId = 'atiende' | 'changa' | 'rize' | 'tierradentro' | 'matchpoint' | 'miralab';
 
 /** Logo y enlaces de cada proyecto destacado (los textos viven en messages/*.json). */
 const PROJECT_ASSETS: Record<
   ProjectId,
   { logo: string; links: { label: LinkLabelKey; href: string; play?: boolean }[] }
 > = {
+  atiende: {
+    logo: '/images/miralab-monogram.png',
+    links: [{ label: 'featuredQuickLinkWeb', href: `${MIRALAB_SITE_URL}/atiende` }],
+  },
   changa: {
     logo: '/images/changa-icon.png',
     links: [
@@ -107,16 +111,16 @@ type FeaturedProjectText = {
 
 const EXPERIENCE_ROLES = [
   {
-    title: 'roleDatadopeTitle',
-    meta: 'roleDatadopeMeta',
-    company: 'roleDatadopeCompany',
-    bullets: 'roleDatadopeBullets',
-  },
-  {
     title: 'roleMiralabTitle',
     meta: 'roleMiralabMeta',
     company: 'roleMiralabCompany',
     bullets: 'roleMiralabBullets',
+  },
+  {
+    title: 'roleDatadopeTitle',
+    meta: 'roleDatadopeMeta',
+    company: 'roleDatadopeCompany',
+    bullets: 'roleDatadopeBullets',
   },
   {
     title: 'roleMinsaitTitle',
@@ -152,8 +156,8 @@ const EXPERIENCE_ROLES = [
 
 /** Bullets kept in the PDF (by index, in this order) so it fits on one page; the web page shows all. */
 const PDF_BULLET_INDEXES: Record<(typeof EXPERIENCE_ROLES)[number]['bullets'], number[]> = {
-  roleDatadopeBullets: [0, 1, 2],
-  roleMiralabBullets: [1, 2, 5],
+  roleMiralabBullets: [1, 2, 3],
+  roleDatadopeBullets: [0],
   roleMinsaitBullets: [0, 1],
   roleUrbanyBullets: [],
   roleWorksutBullets: [],
@@ -197,7 +201,7 @@ export async function generateMetadata({ params }: CvPageProps): Promise<Metadat
           url: `${CV_SITE_URL}/og-cv.png`,
           width: 1200,
           height: 627,
-          alt: 'Octavio Frangipani — Senior Full Stack & AI Engineer',
+          alt: 'Octavio Frangipani — Senior Full Stack & Applied AI Engineer',
         },
       ],
     },
