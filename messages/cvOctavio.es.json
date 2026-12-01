@@ -62,11 +62,8 @@
       "Ciclo de calidad de IA aplicada: evals por rubro (41–42 de 42 casos), una batería de red team de 84 casos en 5 idiomas (US$ 0,21 por corrida) que detectó derivaciones perdidas y huecos de enmascarado, y una comparación Haiku vs Sonnet de acierto, latencia y costo (~US$ 0,0002 por respuesta, ~20 veces más barato) que definió modelo y prompt.",
       "Cobro y operación: suscripciones de Mercado Pago (preapproval, webhooks firmados con HMAC, devoluciones), plantillas de WhatsApp en Twilio, crons de Vercel, monitor de salud cada 10 minutos y costo por cliente. Más de 220 tests, muchos contra un Postgres real (PGlite).",
       "App de Miralab: app Expo/React Native para el estudio y sus clientes (vitrina, presupuestos, asistente con IA y un área del negocio con notificaciones push de derivaciones), con actualizaciones OTA por EAS Update y actualizaciones dentro de la app; en prueba cerrada en Google Play.",
-      "Changa: app para trabajadores de oficios con un asistente de WhatsApp sobre la API de Claude (tool use) que arma presupuestos y consulta la agenda. Armé una batería de evals de 68 casos: 98,5% de acierto con Claude Haiku a ~US$ 0,0002 por mensaje, con respaldo por reglas si el modelo falla. Expo, React Native, Next.js y Supabase (Postgres + RLS); en prueba cerrada en Google Play.",
       "Miralab Vende: motor de tiendas multi-negocio; un solo código dibuja la web de cada comercio a partir de sus datos en cuatro modelos (turnos, catálogo, pedidos por encargo y portfolio con presupuesto), con cobro por Mercado Pago y panel del dueño (Next.js, Vercel).",
-      "Rize: app de calistenia con un coach de IA sobre la API de Claude (plan adaptativo, progresiones y entrenamiento en vivo); Expo, React Native, Next.js y Supabase; en prueba cerrada en Google Play.",
       "Tierradentro Cimarrón: juego de rol online multijugador para web, escritorio y Android. Servidor en tiempo real con Node.js y WebSockets con interés por cercanía (probado con 200 jugadores simultáneos), bots por facciones que se pelean, se ayudan y se traicionan, cliente en Phaser y TypeScript de punta a punta; versión Android en prueba cerrada en Google Play.",
-      "Matchpoint: app de torneos de vóley playa publicada en Google Play (Expo, React Native, TypeScript, Zustand, TanStack Query, API serverless en Vercel, MongoDB), más un sitio público en Next.js.",
       "IA local en una RTX 3090: Ollama (Qwen 3) para clasificación masiva y priorización de mails, faster-whisper para transcribir y SDXL/FLUX para generar imágenes, para reservar el gasto en APIs a lo que de verdad lo necesita."
     ],
     "roleMinsaitTitle": "Software Engineer",
@@ -136,6 +133,24 @@
         "stack": "API de Claude (tool use) · Next.js · TypeScript · Supabase (Postgres, RLS) · Twilio WhatsApp · Zernio · Mercado Pago · Crons de Vercel · Expo"
       },
       {
+        "id": "tierradentro",
+        "title": "Tierradentro Cimarrón",
+        "tagline": "Juego de rol multijugador online · web, escritorio y Android",
+        "description": "Juego de rol online de estilo clásico ambientado en un mundo de fantasía criolla: servidor multijugador en tiempo real, bots, facciones, misiones y economía propia. Versión Android en prueba cerrada en Google Play.",
+        "stack": "TypeScript · Node.js · WebSockets · Phaser · SQLite · Capacitor"
+      },
+      {
+        "id": "miralab",
+        "title": "Miralab",
+        "tagline": "Estudio de software e IA",
+        "description": "Web del estudio en español, inglés e italiano, con el portfolio de proyectos, demos de IA en vivo y contacto.",
+        "stack": "Next.js · React · TypeScript · next-intl · API de Claude · API de OpenAI"
+      }
+    ],
+    "sectionPersonalProjects": "Proyectos personales",
+    "personalProjectsIntro": "Apps propias que diseñé, desarrollé y publiqué por mi cuenta, fuera de Miralab.",
+    "personalProjects": [
+      {
         "id": "changa",
         "title": "Changa",
         "tagline": "Asistente de WhatsApp con IA para oficios",
@@ -150,25 +165,11 @@
         "stack": "API de Claude · Expo · React Native · TypeScript · Next.js · Supabase"
       },
       {
-        "id": "tierradentro",
-        "title": "Tierradentro Cimarrón",
-        "tagline": "Juego de rol multijugador online · web, escritorio y Android",
-        "description": "Juego de rol online de estilo clásico ambientado en un mundo de fantasía criolla: servidor multijugador en tiempo real, bots, facciones, misiones y economía propia. Versión Android en prueba cerrada en Google Play.",
-        "stack": "TypeScript · Node.js · WebSockets · Phaser · SQLite · Capacitor"
-      },
-      {
         "id": "matchpoint",
         "title": "Matchpoint",
         "tagline": "Torneos de vóley playa · en Google Play",
         "description": "App Android para organizadores y jugadores: invitaciones, equipos de dos, divisiones, resultados en vivo y pronósticos, más un sitio público en Next.js con torneos, equipos, partidos y clasificaciones.",
         "stack": "Expo · React Native · TypeScript · NativeWind · Zustand · TanStack Query · API serverless (Vercel) · MongoDB · Next.js"
-      },
-      {
-        "id": "miralab",
-        "title": "Miralab",
-        "tagline": "Estudio de software e IA",
-        "description": "Web del estudio en español, inglés e italiano, con el portfolio de proyectos, demos de IA en vivo y contacto.",
-        "stack": "Next.js · React · TypeScript · next-intl · API de Claude · API de OpenAI"
       }
     ]
   }

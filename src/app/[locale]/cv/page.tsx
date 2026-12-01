@@ -41,6 +41,10 @@ const whatsappChatHref = (e164: string) => `https://wa.me/${e164}`;
 const EDUCATION_TITLE_SEP = ' · ';
 
 const MIRALAB_SITE_URL = 'https://miralab.ar';
+/** Proyectos personales (fuera de Miralab), cada uno en su subdominio propio. */
+const CHANGA_SITE_URL = 'https://changa.frangipani.dev';
+const RIZE_SITE_URL = 'https://rize.frangipani.dev';
+const MATCHPOINT_SITE_URL = 'https://matchpoint.frangipani.dev';
 /** URL pública de este CV (sin barra final). Configurable para dominio propio. */
 const CV_SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://octapf.github.io/cv-web').replace(
   /\/$/,
@@ -70,13 +74,13 @@ const PROJECT_ASSETS: Record<
   changa: {
     logo: '/images/changa-icon.png',
     links: [
-      { label: 'featuredQuickLinkAssistant', href: 'https://changa.miralab.ar/asistente' },
-      { label: 'featuredQuickLinkWeb', href: 'https://changa.miralab.ar' },
+      { label: 'featuredQuickLinkAssistant', href: `${CHANGA_SITE_URL}/asistente` },
+      { label: 'featuredQuickLinkWeb', href: CHANGA_SITE_URL },
     ],
   },
   rize: {
     logo: '/images/rize-icon.png',
-    links: [{ label: 'featuredQuickLinkWeb', href: 'https://rize.miralab.ar' }],
+    links: [{ label: 'featuredQuickLinkWeb', href: RIZE_SITE_URL }],
   },
   tierradentro: {
     logo: '/images/tierradentro-cimarron-logo.png',
@@ -90,9 +94,9 @@ const PROJECT_ASSETS: Record<
         href: 'https://play.google.com/store/apps/details?id=com.miralab.matchpoint',
         play: true,
       },
-      { label: 'featuredQuickLinkWeb', href: 'https://matchpoint.miralab.ar/' },
-      { label: 'featuredQuickLinkGithubApp', href: 'https://github.com/miralab-ar/matchpoint' },
-      { label: 'featuredQuickLinkGithubWeb', href: 'https://github.com/miralab-ar/matchpoint-web' },
+      { label: 'featuredQuickLinkWeb', href: `${MATCHPOINT_SITE_URL}/` },
+      { label: 'featuredQuickLinkGithubApp', href: 'https://github.com/octapf/matchpoint' },
+      { label: 'featuredQuickLinkGithubWeb', href: 'https://github.com/octapf/matchpoint-web' },
     ],
   },
   miralab: {
@@ -215,6 +219,7 @@ export default async function CvOctavioFrangipaniPage({ params }: CvPageProps) {
   const t = await getTranslations({ locale, namespace: 'cvOctavio' });
   const educationLines = t.raw('educationLines') as string[];
   const featuredProjects = t.raw('featuredProjects') as FeaturedProjectText[];
+  const personalProjects = t.raw('personalProjects') as FeaturedProjectText[];
 
   const educationParsed: CvPdfEducationLine[] = educationLines.map((line) => {
     const cut = line.indexOf(EDUCATION_TITLE_SEP);
@@ -237,6 +242,52 @@ export default async function CvOctavioFrangipaniPage({ params }: CvPageProps) {
         .map((index) => ({ text: bullets[index] })),
     };
   });
+
+  const renderProject = (project: FeaturedProjectText) => {
+    const assets = PROJECT_ASSETS[project.id];
+    return (
+      <article key={project.id} className={styles.project}>
+        <div className={styles.projectHead}>
+          <Image
+            src={`${BASE_PATH}${assets.logo}`}
+            alt=""
+            width={48}
+            height={48}
+            loading="eager"
+            className={styles.projectLogo}
+          />
+          <div>
+            <h3 className={styles.projectTitle}>{project.title}</h3>
+            <p className={styles.projectTagline}>{project.tagline}</p>
+          </div>
+        </div>
+        <p className={styles.projectBody}>{project.description}</p>
+        <p className={styles.projectStack}>
+          <span className={styles.projectStackLabel}>{t('featuredStackLabel')}: </span>
+          {project.stack}
+        </p>
+        <ul
+          className={styles.projectLinks}
+          aria-label={t('featuredLinksAria', { project: project.title })}
+        >
+          {assets.links.map((link) => (
+            <li key={link.href}>
+              <a
+                href={link.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={styles.projectLink}
+              >
+                {link.play ? <PlayStoreGlyph className={styles.playStoreGlyph} /> : null}
+                <span>{t(link.label)}</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </article>
+    );
+  };
 
   const skills = SKILL_KEYS.map(([title, body]) => ({ title: t(title), body: t(body) }));
 
@@ -429,53 +480,15 @@ export default async function CvOctavioFrangipaniPage({ params }: CvPageProps) {
             {t('sectionFeaturedProjects')}
           </h2>
           <p className={styles.sectionIntro}>{t('featuredProjectsIntro')}</p>
-          <div className={styles.projectGrid}>
-            {featuredProjects.map((project) => {
-              const assets = PROJECT_ASSETS[project.id];
-              return (
-                <article key={project.id} className={styles.project}>
-                  <div className={styles.projectHead}>
-                    <Image
-                      src={`${BASE_PATH}${assets.logo}`}
-                      alt=""
-                      width={48}
-                      height={48}
-                      loading="eager"
-                      className={styles.projectLogo}
-                    />
-                    <div>
-                      <h3 className={styles.projectTitle}>{project.title}</h3>
-                      <p className={styles.projectTagline}>{project.tagline}</p>
-                    </div>
-                  </div>
-                  <p className={styles.projectBody}>{project.description}</p>
-                  <p className={styles.projectStack}>
-                    <span className={styles.projectStackLabel}>{t('featuredStackLabel')}: </span>
-                    {project.stack}
-                  </p>
-                  <ul
-                    className={styles.projectLinks}
-                    aria-label={t('featuredLinksAria', { project: project.title })}
-                  >
-                    {assets.links.map((link) => (
-                      <li key={link.href}>
-                        <a
-                          href={link.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className={styles.projectLink}
-                        >
-                          {link.play ? <PlayStoreGlyph className={styles.playStoreGlyph} /> : null}
-                          <span>{t(link.label)}</span>
-                          <span aria-hidden="true">↗</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
-                </article>
-              );
-            })}
-          </div>
+          <div className={styles.projectGrid}>{featuredProjects.map(renderProject)}</div>
+        </section>
+
+        <section className={styles.section} aria-labelledby="personal-projects">
+          <h2 id="personal-projects" className={styles.sectionTitle}>
+            {t('sectionPersonalProjects')}
+          </h2>
+          <p className={styles.sectionIntro}>{t('personalProjectsIntro')}</p>
+          <div className={styles.projectGrid}>{personalProjects.map(renderProject)}</div>
         </section>
 
         <section className={styles.section} aria-labelledby="skills">
