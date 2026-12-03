@@ -63,7 +63,6 @@
       "Billing and ops: Mercado Pago subscriptions (preapproval, HMAC-signed webhooks, refunds), Twilio WhatsApp templates, Vercel crons, a 10-minute health monitor and per-client unit economics. 220+ tests, many on a real Postgres (PGlite).",
       "Miralab App: Expo/React Native app for the studio and its clients (showcase, quotes, AI assistant and a business area with push notifications for handoffs), with OTA updates via EAS Update and in-app updates; in closed testing on Google Play.",
       "Miralab Vende: multi-tenant storefront engine; one codebase renders each business's site from its data across four models (bookings, catalog, made-to-order, portfolio with quotes), with Mercado Pago checkout and an owner dashboard (Next.js, Vercel).",
-      "Tierradentro Cimarrón: multiplayer online RPG for web, desktop and Android. Real-time Node.js/WebSocket server with interest management (load-tested to 200 concurrent players), faction bots that fight, help and betray each other, Phaser client, TypeScript end to end; Android build in closed testing on Google Play.",
       "Local AI stack on an RTX 3090: Ollama (Qwen 3) for batch classification and email triage, faster-whisper for transcription and SDXL/FLUX for image generation, to keep API spend for the work that needs it."
     ],
     "roleMinsaitTitle": "Software Engineer",
@@ -133,13 +132,6 @@
         "stack": "Claude API (tool use) · Next.js · TypeScript · Supabase (Postgres, RLS) · Twilio WhatsApp · Zernio · Mercado Pago · Vercel crons · Expo"
       },
       {
-        "id": "tierradentro",
-        "title": "Tierradentro Cimarrón",
-        "tagline": "Multiplayer online RPG · web, desktop and Android",
-        "description": "Classic-style online RPG set in an Argentine folk-fantasy world: real-time multiplayer server, bots, factions, quests and an in-game economy. Android build in closed testing on Google Play.",
-        "stack": "TypeScript · Node.js · WebSockets · Phaser · SQLite · Capacitor"
-      },
-      {
         "id": "miralab",
         "title": "Miralab",
         "tagline": "Software & AI studio",
@@ -170,6 +162,13 @@
         "tagline": "Beach-volleyball tournaments · on Google Play",
         "description": "Android app for organizers and players: invites, two-person teams, divisions, live results and score predictions, plus a public Next.js site with tournament listings, teams, matches and standings.",
         "stack": "Expo · React Native · TypeScript · NativeWind · Zustand · TanStack Query · Serverless API (Vercel) · MongoDB · Next.js"
+      },
+      {
+        "id": "tierradentro",
+        "title": "Tierradentro Cimarrón",
+        "tagline": "Multiplayer online RPG · web, desktop and Android",
+        "description": "Classic-style online RPG set in an Argentine folk-fantasy world: real-time multiplayer server, bots, factions, quests and an in-game economy. Android build in closed testing on Google Play.",
+        "stack": "TypeScript · Node.js · WebSockets · Phaser · SQLite · Capacitor"
       }
     ]
   }

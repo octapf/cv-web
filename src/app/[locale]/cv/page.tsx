@@ -41,10 +41,15 @@ const whatsappChatHref = (e164: string) => `https://wa.me/${e164}`;
 const EDUCATION_TITLE_SEP = ' · ';
 
 const MIRALAB_SITE_URL = 'https://miralab.ar';
-/** Proyectos personales (fuera de Miralab), cada uno en su subdominio propio. */
-const CHANGA_SITE_URL = 'https://changa.frangipani.dev';
-const RIZE_SITE_URL = 'https://rize.frangipani.dev';
-const MATCHPOINT_SITE_URL = 'https://matchpoint.frangipani.dev';
+/**
+ * Proyectos personales (fuera de Miralab). Destino final: su subdominio en frangipani.dev.
+ * TODO: cuando `*.frangipani.dev` tenga DNS, cambiar a https://<proyecto>.frangipani.dev.
+ * Mientras tanto, la URL de Vercel de cada proyecto (responde siempre).
+ */
+const CHANGA_SITE_URL = 'https://changa-five.vercel.app';
+const RIZE_SITE_URL = 'https://rize-seven-rust.vercel.app';
+const MATCHPOINT_SITE_URL = 'https://matchpoint-web.vercel.app';
+const TIERRADENTRO_SITE_URL = 'https://tierradentrocimarron.vercel.app';
 /** URL pública de este CV (sin barra final). Configurable para dominio propio. */
 const CV_SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://octapf.github.io/cv-web').replace(
   /\/$/,
@@ -84,7 +89,7 @@ const PROJECT_ASSETS: Record<
   },
   tierradentro: {
     logo: '/images/tierradentro-cimarron-logo.png',
-    links: [{ label: 'featuredQuickLinkWeb', href: 'https://tierradentrocimarron.miralab.ar' }],
+    links: [{ label: 'featuredQuickLinkWeb', href: TIERRADENTRO_SITE_URL }],
   },
   matchpoint: {
     logo: '/images/matchpoint-icon.png',
