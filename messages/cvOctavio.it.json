@@ -1,8 +1,8 @@
 {
   "cvOctavio": {
-    "metaTitle": "Octavio Frangipani — Senior Full Stack & Applied AI Engineer",
-    "siteDescription": "Senior Full Stack & Applied AI Engineer (prodotti basati su LLM con la Claude API, React, TypeScript, Next.js, Node.js, Python/FastAPI). Curriculum in italiano, inglese e spagnolo.",
-    "metaDescription": "Senior Full Stack & Applied AI Engineer: prodotti basati su LLM in produzione con la Claude API (tool use, eval, red teaming, controllo dei costi) e full stack con React, TypeScript, Next.js, Node.js e Python/FastAPI. Da Buenos Aires (GMT-3), disponibile per ruoli remoti come contractor o a tempo pieno.",
+    "metaTitle": "Octavio Frangipani — Senior Full Stack Developer",
+    "siteDescription": "Senior Full Stack Developer (React, TypeScript, Next.js, Node.js). Curriculum in italiano, inglese e spagnolo.",
+    "metaDescription": "Senior Full Stack Developer: oltre 5 anni di esperienza nello sviluppo di prodotti web con React, TypeScript, Next.js e Node.js. Da Buenos Aires (GMT-3), disponibile da remoto come contractor, part-time o a tempo pieno.",
     "langSwitchAria": "Lingua della pagina",
     "langEs": "ES",
     "langEn": "EN",
@@ -11,14 +11,13 @@
     "pdfDownload": "Scarica PDF",
     "pdfGenerating": "Generazione…",
     "pdfAria": "Scarica il CV in PDF",
-    "pdfFilename": "cv-octavio-frangipani-senior-full-stack-applied-ai-engineer-IT.pdf",
+    "pdfFilename": "cv-octavio-frangipani-senior-full-stack-developer-IT.pdf",
     "pdfFullCvLabel": "CV completo e progetti",
-    "headline": "Senior Full Stack & Applied AI Engineer",
-    "headlineStack": "Prodotti basati su LLM (Claude API · tool use · eval) · React · TypeScript · Next.js · Node.js · Python/FastAPI · Postgres",
-    "availability": "Disponibile da remoto come contractor (B2B) o a tempo pieno · USA, Europa e Argentina",
+    "headline": "Senior Full Stack Developer",
+    "headlineStack": "React · TypeScript · Next.js · Node.js",
+    "availability": "Disponibile come contractor (B2B), part-time o a tempo pieno · Remoto",
     "metaContactAria": "Contatti e link",
     "location": "Buenos Aires, Argentina (GMT-3) · Remoto · Cittadino UE",
-    "whatsappAria": "Invia un messaggio WhatsApp a +34 722 696 514 (Spagna)",
     "whatsappArAria": "Invia un messaggio WhatsApp a +54 911 3913 1406 (Argentina)",
     "linkedin": "LinkedIn",
     "github": "GitHub",
@@ -27,76 +26,69 @@
     "langSpanish": "Spagnolo (madrelingua)",
     "langEnglish": "Inglese (C1, professionale)",
     "sectionSummary": "Profilo",
-    "summaryRich": "Senior Full Stack & Applied AI Engineer con oltre 5 anni di esperienza nel portare in produzione prodotti web e mobile con <k>React</k>, <k>TypeScript</k> e <k>Next.js</k>, su backend <k>Node.js</k> e <k>Python/FastAPI</k>. Porto le funzionalità basate su LLM dal prototipo alla produzione: <k>tool use</k>, risposte ancorate ai dati dell'attività, <k>eval</k> e <k>red teaming</k>, difesa dalla prompt injection, budget di costo e latenza, e il prodotto, i pagamenti e l'operatività intorno. Come fondatore di <k>Miralab</k> ho realizzato <k>Miralab Atiende</k>, una piattaforma multi-tenant di assistenti IA per WhatsApp, Instagram e Messenger basata sulla <k>Claude API</k> (<k>98–100%</k> negli eval per settore a ~0,0002 USD per risposta, isolamento per cliente con RLS di Postgres), con abbonamenti Mercado Pago, pannello cliente e un'app Expo con aggiornamenti OTA e notifiche push. In precedenza ho sviluppato <k>IOMETRICS SmartOps®</k>, una <k>piattaforma di IA</k> per l'analisi degli incidenti in Datadope (oltre 110 MR integrate), e progettato un <k>sistema di microfrontend</k> per <k>Zara/Inditex</k> in Minsait (consegne più rapide del <k>25%</k> con lo sviluppo assistito dall'IA). Solido su testing (TDD, Playwright), code review e <k>sviluppo assistito da agenti</k> (Claude Code, Cursor). Sovrapposizione completa con l'orario lavorativo degli USA e al mattino con l'Europa.",
-    "summaryPdfRich": "Senior Full Stack & Applied AI Engineer con oltre 5 anni di esperienza nel portare in produzione prodotti web e mobile con <k>React</k>, <k>TypeScript</k>, <k>Next.js</k>, <k>Node.js</k> e <k>Python/FastAPI</k>. Porto in produzione funzionalità basate su <k>LLM</k>: tool use, eval, red teaming e budget di costo. Ho realizzato <k>Miralab Atiende</k>, una piattaforma multi-tenant di assistenti IA con la <k>Claude API</k> (<k>98–100%</k> negli eval per settore), una <k>piattaforma di IA</k> per l'analisi degli incidenti in <k>Datadope</k> e un <k>sistema di microfrontend</k> per <k>Zara/Inditex</k>. Sovrapposizione completa con gli USA e al mattino con l'Europa.",
+    "summaryRich": "Sviluppatore full stack con oltre 5 anni di esperienza in prodotti web con <k>React</k>, <k>TypeScript</k> e <k>Next.js</k>. In <k>Minsait</k> ho lavorato a un sistema di microfrontend per <k>Zara/Inditex</k> e realizzato dashboard in Next.js per i KPI di stock. In <k>Datadope</k> ho lavorato a <k>IOMETRICS SmartOps®</k>, una piattaforma per l'analisi degli incidenti, con oltre 110 merge request integrate in circa sei mesi. Uso <k>Claude Code</k> e <k>Cursor</k> ogni giorno e ho fondato <k>Miralab</k>, dove guido il prodotto e gli agenti IA che scrivono il codice. Piena sovrapposizione con l'orario degli USA.",
+    "summaryPdfRich": "Sviluppatore full stack con oltre 5 anni di esperienza in prodotti web con <k>React</k>, <k>TypeScript</k> e <k>Next.js</k>. In <k>Minsait</k> ho lavorato a un sistema di microfrontend per <k>Zara/Inditex</k> e realizzato dashboard in Next.js per i KPI di stock. In <k>Datadope</k> ho lavorato a <k>IOMETRICS SmartOps®</k>, una piattaforma per l'analisi degli incidenti, con oltre 110 merge request integrate in circa sei mesi. Uso <k>Claude Code</k> e <k>Cursor</k> ogni giorno e ho fondato <k>Miralab</k>, dove guido il prodotto e gli agenti IA che scrivono il codice. Piena sovrapposizione con l'orario degli USA.",
     "sectionSkills": "Competenze",
     "skillFrontendTitle": "Frontend",
-    "skillFrontendBody": "React · TypeScript · Next.js · React Native / Expo (EAS Update, push) · Redux · Zustand · TanStack Query · WebSocket · Accessibilità (WCAG)",
-    "skillBackendTitle": "Backend e dati",
-    "skillBackendBody": "Node.js · Python · FastAPI · PostgreSQL · Supabase (RLS, Auth) · MongoDB · REST · GraphQL · Webhook · Twilio WhatsApp · Mercado Pago",
-    "skillAiTitle": "IA e LLM",
-    "skillAiBody": "Claude API (tool use, prompt caching) · OpenAI API (speech-to-text) · Eval e red teaming di LLM · Difesa dalla prompt injection · Benchmark di modelli e costi · Agenti IA · Modelli locali su GPU (Ollama, SDXL, FLUX) · Claude Code · Cursor",
+    "skillFrontendBody": "React · TypeScript · JavaScript · Next.js · Redux · Zustand · TanStack Query · WebSockets · HTML · CSS · WCAG",
+    "skillBackendTitle": "Backend e rilascio",
+    "skillBackendBody": "Node.js · API REST · PostgreSQL · MongoDB · CI/CD (Jenkins, GitLab CI, GitHub Actions)",
+    "skillAiTitle": "Sviluppo assistito dall'IA",
+    "skillAiBody": "Claude Code · Cursor · GitHub Copilot",
     "skillTestingTitle": "Testing",
-    "skillTestingBody": "TDD · Playwright · Vitest · Cypress · Jest · pytest",
-    "skillToolingTitle": "DevOps e workflow",
-    "skillToolingBody": "CI/CD (GitHub Actions, GitLab CI, Jenkins) · Docker · Vercel (cron, monitoraggio) · EAS Build · Pubblicazione su Google Play · Webpack Module Federation",
+    "skillTestingBody": "Playwright · Vitest · Cypress · Jest · TDD",
+    "skillToolingTitle": "Architettura",
+    "skillToolingBody": "Microfrontend (Webpack Module Federation) · componenti riutilizzabili · virtualizzazione di liste",
     "sectionExperience": "Esperienza",
     "roleDatadopeTitle": "Full Stack Developer",
     "roleDatadopeMeta": "Mag 2026 – Nov 2026",
     "roleDatadopeCompany": "Datadope · Buenos Aires (Remoto)",
     "roleDatadopeBullets": [
-      "Ho sviluppato IOMETRICS SmartOps®, una piattaforma di IA che aiuta i team operativi ad analizzare gli incidenti con una persona sempre al controllo (Next.js · React · TypeScript · Python · FastAPI · PostgreSQL).",
-      "Oltre 110 MR integrate tra frontend e backend con flussi assistiti dall'IA (Claude Code, Cursor); ho contribuito a ripensare il processo del team intorno a questi strumenti: attività end-to-end più ampie, code review con agenti e un coordinamento tra team più snello.",
-      "Backend e IA: analisi automatica degli alert, validazione dei contratti di ingestione e migrazioni di database sicure; contributi alle funzionalità dell'agente IA e alle tutele della privacy dei dati.",
-      "Aggiornamenti in tempo reale affidabili via WebSocket: refresh del token, riconnessione, riconciliazione con la paginazione lato server e notifiche dei nuovi alert.",
-      "Rafforzamento dell'autenticazione su frontend e backend: policy di robustezza, scadenza e cronologia delle password, blocco degli account, controllo delle sessioni simultanee e accesso SAML.",
-      "Ho riprogettato la vista eventi della console operativa (colonne configurabili, URL degli alert condivisibili) e creato una modalità demo per le presentazioni ai clienti.",
-      "Miglioramenti di performance (virtualizzazione delle liste, profiling sotto carico) e accessibilità (WCAG 2.2 AA), supportati da test con Playwright, Vitest e pytest."
+      "Ho sviluppato IOMETRICS SmartOps®, una piattaforma che aiuta i team operativi ad analizzare gli incidenti (Next.js, React, TypeScript, PostgreSQL); oltre 110 merge request integrate.",
+      "Ho ridisegnato la vista eventi della console operativa, con colonne configurabili e URL degli avvisi condivisibili.",
+      "Ho reso affidabili gli aggiornamenti in tempo reale via WebSocket: rinnovo del token, riconnessione, notifiche di nuovi avvisi e riconciliazione con la paginazione lato server.",
+      "Ho migliorato le prestazioni con virtualizzazione di liste e profiling del carico, e l'accessibilità secondo WCAG 2.2 AA, con test in Playwright e Vitest."
     ],
-    "roleMiralabTitle": "Founder · Full Stack & AI Engineer",
+    "roleMiralabTitle": "Fondatore",
     "roleMiralabMeta": "Dic 2025 – Presente",
     "roleMiralabCompany": "Miralab · Buenos Aires (Remoto · Azienda propria)",
     "roleMiralabBullets": [
-      "Ho fondato uno studio di software e IA; progetto, sviluppo e rilascio ogni prodotto dall'inizio alla fine: web, app mobile, IA applicata, pagamenti e operatività.",
-      "Miralab Atiende: piattaforma multi-tenant di assistenti IA per WhatsApp, Instagram e Messenger. Claude Haiku con tool use ancorato ai dati di ogni attività, passaggio al titolare (email, WhatsApp, push), trascrizione dei vocali, isolamento con RLS di Postgres e budget IA per cliente.",
-      "Ciclo di qualità dell'IA applicata: eval per settore (41–42 su 42 casi), una batteria di red team di 84 casi in 5 lingue (0,21 USD per esecuzione) che ha rilevato passaggi persi e lacune di mascheramento, e un confronto Haiku vs Sonnet su accuratezza, latenza e costo (~0,0002 USD per risposta, ~20 volte meno) che ha definito modello e prompt.",
-      "Pagamenti e operatività: abbonamenti Mercado Pago (preapproval, webhook firmati HMAC, rimborsi), template WhatsApp su Twilio, cron di Vercel, monitor di salute ogni 10 minuti e costo per cliente. Oltre 220 test, molti su un Postgres reale (PGlite).",
-      "App Miralab: app Expo/React Native per lo studio e i suoi clienti (vetrina, preventivi, assistente IA e un'area dell'attività con notifiche push dei passaggi al titolare), con aggiornamenti OTA tramite EAS Update e aggiornamenti in-app; in test chiuso su Google Play.",
-      "Miralab Vende: motore di negozi online multi-tenant; un unico codice genera il sito di ogni attività dai suoi dati in quattro modelli (prenotazioni, catalogo, ordini su richiesta e portfolio con preventivo), con pagamento Mercado Pago e pannello del titolare (Next.js, Vercel).",
-      "IA locale su una RTX 3090: Ollama (Qwen 3) per classificazione massiva e smistamento delle email, faster-whisper per la trascrizione e SDXL/FLUX per la generazione di immagini, per riservare la spesa in API al lavoro che ne ha davvero bisogno."
+      "Direzione di prodotto e IA: ho fondato l'azienda e guido il prodotto, dalla definizione al rilascio. Dirigo agenti IA di programmazione (Claude Code), che scrivono la maggior parte del codice (Next.js, TypeScript, PostgreSQL).",
+      "Chatbot IA, lanciato: risponde ai messaggi e ai vocali di WhatsApp, Instagram e Facebook di un'attività, con una inbox da cui il titolare può prendere in mano qualsiasi chat. Una demo dal vivo crea un chatbot di prova a partire dal sito dell'attività.",
+      "Pagamenti: registrazione self-service, abbonamenti Mercado Pago e fatturazione automatica.",
+      "Qualità e sicurezza: conversazioni simulate con clienti, test contro la prompt injection, avvisi automatici di interruzione; osservabilità in corso.",
+      "Web e mobile: sito in due lingue con il chatbot integrato, siti con prenotazioni e app mobile in via di pubblicazione (Android in test chiuso, iOS in preparazione).",
+      "Strumenti interni: piattaforma per pianificare e approvare i contenuti e widget Android con lo stato dell'attività.",
+      "Marketing: gestione automatizzata dei social (Instagram, Facebook, YouTube, LinkedIn), campagne pubblicitarie su Meta, video e immagini con l'aiuto dell'IA."
     ],
     "roleMinsaitTitle": "Software Engineer",
     "roleMinsaitMeta": "Feb 2024 – Feb 2026",
     "roleMinsaitCompany": "Minsait · Barcellona (Remoto)",
     "roleMinsaitBullets": [
-      "Ho progettato l'architettura del sistema di microfrontend (Webpack Module Federation) per Zara/Inditex, uno dei più grandi brand retail al mondo.",
-      "Ho accelerato del 25% il rilascio di funzionalità introducendo lo sviluppo assistito dall'IA (GitHub Copilot) nel flusso del team, mantenendo Clean Code, SOLID e test automatizzati.",
-      "Ho sviluppato dashboard Next.js per l'analisi dei KPI di stock con Redux, Zustand e caching dello stato server con TanStack Query, riducendo le chiamate API ridondanti; ho pubblicato su npm librerie di componenti UI riutilizzate da più team.",
-      "Rilasci a basso rischio con TDD, test end-to-end in Cypress e validazioni CRUD specifiche per mercato; CI/CD con Jenkins.",
-      "Ho trasformato i design Figma in interfacce accessibili (WCAG) e responsive insieme al team UX, guidando code review e collaborazione tra team negli sprint con Jira e Confluence."
+      "Ho sviluppato funzionalità per Zara/Inditex all'interno di un'architettura di microfrontend già definita (Webpack Module Federation), con librerie UI modulari pubblicate su npm.",
+      "Ho realizzato dashboard in Next.js per l'analisi dei KPI di stock con Redux, Zustand e TanStack Query, riducendo le chiamate ridondanti alle API.",
+      "Ho rilasciato nuove funzionalità con GitHub Copilot come parte del lavoro quotidiano di sviluppo.",
+      "Ho trasformato i design Figma in interfacce accessibili e responsive insieme al team UX e ho partecipato alle code review.",
+      "Rilasci a basso rischio con TDD, test end-to-end in Cypress e CI/CD con Jenkins."
     ],
     "roleUrbanyTitle": "Full Stack Developer",
     "roleUrbanyMeta": "Feb 2023 – Feb 2024",
     "roleUrbanyCompany": "Urbany Hostels · Barcellona (Ibrido)",
     "roleUrbanyBullets": [
-      "Ho realizzato prodotti SaaS e integrazioni MVP con le API di Stripe e PayPal, migliorando la conversione delle prenotazioni.",
-      "Ho progettato servizi backend con flussi di dati basati su JSON; sul client, hook React personalizzati e stato globale con Redux per i flussi di prenotazione e amministrazione.",
-      "Qualità garantita da test unitari Jest e pipeline di test automatizzate."
+      "Ho sviluppato i flussi di prenotazione e amministrazione con hook React personalizzati e Redux, e integrato i pagamenti con Stripe e PayPal.",
+      "Ho progettato i servizi backend di supporto e coperto il codice con test unitari in Jest in pipeline automatiche."
     ],
     "roleWorksutTitle": "Full Stack Developer",
     "roleWorksutMeta": "Dic 2021 – Mag 2022",
     "roleWorksutCompany": "Worksut · Barcellona (Remoto · Freelance)",
     "roleWorksutBullets": [
-      "Ho sviluppato API REST con Node.js e gestito database SQL e NoSQL (MongoDB).",
-      "TypeScript e design pattern su tutto lo stack, con gestione dello stato React/Redux in un team Agile/Scrum.",
-      "Ho automatizzato attività infrastrutturali con script Bash e mantenuto un flusso Git rigoroso, in stretta collaborazione con i designer UX/UI."
+      "Ho sviluppato interfacce React/Redux in TypeScript e API REST con Node.js, SQL e MongoDB in un team Scrum."
     ],
     "roleLetiziaTitle": "Full Stack Developer",
     "roleLetiziaMeta": "Feb 2021 – Gen 2022",
     "roleLetiziaCompany": "Letizia · Buenos Aires (Remoto · Freelance)",
     "roleLetiziaBullets": [
-      "Ho integrato pagamenti PayPal e Mercado Pago in frontend React, con Redux per checkout e stato di sessione e autenticazione OTP.",
-      "Ho sviluppato API REST con Node.js e gestito database NoSQL per transazioni e utenti."
+      "Ho integrato PayPal e Mercado Pago nei checkout React, con stato in Redux e autenticazione OTP."
     ],
     "roleSodimacTitle": "Head of Photography",
     "roleSodimacMeta": "Nov 2013 – Mag 2019",
@@ -106,7 +98,6 @@
     ],
     "sectionEducation": "Formazione",
     "educationLines": [
-      "AI Engineering · API LLM, agenti IA e RAG (formazione IA e corsi di Claude Code) · Feb–Mag 2026",
       "Full Stack Web Developer · IT Academy – Barcelona Activa · Apr–Ago 2023",
       "Next.js & React — The Complete Guide · Academind · Mag–Ott 2022",
       "Full Stack Web Developer – E-commerce · Traversy Media · Mar–Lug 2021",
@@ -114,7 +105,7 @@
       "Diploma del Baccellierato Internazionale (IB)"
     ],
     "sectionFeaturedProjects": "Progetti in evidenza",
-    "featuredProjectsIntro": "Prodotti che ho progettato, sviluppato e rilasciato con Miralab.",
+    "featuredProjectsIntro": "Prodotti di Miralab, dove guido il prodotto e gli agenti IA che scrivono il codice.",
     "featuredStackLabel": "Stack",
     "featuredQuickLinkWeb": "Sito web",
     "featuredQuickLinkAssistant": "Prova l'assistente IA",
@@ -126,17 +117,17 @@
     "featuredProjects": [
       {
         "id": "atiende",
-        "title": "Miralab Atiende",
-        "tagline": "Assistente IA multi-tenant per WhatsApp, Instagram e Messenger",
-        "description": "Ogni attività ha un assistente ancorato ai propri dati che risponde ai clienti 24 ore su 24, passa la conversazione al titolare quando serve e trascrive i messaggi vocali. Eval per settore al 98–100%, batteria di red team di 84 casi, budget IA per cliente, abbonamenti Mercado Pago e pannello cliente.",
-        "stack": "Claude API (tool use) · Next.js · TypeScript · Supabase (Postgres, RLS) · Twilio WhatsApp · Zernio · Mercado Pago · Cron di Vercel · Expo"
+        "title": "Chatbot di Miralab",
+        "tagline": "Chatbot IA per WhatsApp, Instagram e Facebook",
+        "description": "Risponde ai messaggi e ai vocali di un'attività, con una inbox da cui il titolare può prendere in mano qualsiasi chat. Una demo dal vivo crea un chatbot di prova a partire dal sito dell'attività. Registrazione self-service con abbonamenti Mercado Pago.",
+        "stack": "Next.js · TypeScript · PostgreSQL · Claude API · Mercado Pago"
       },
       {
         "id": "miralab",
         "title": "Miralab",
-        "tagline": "Studio di software e IA",
-        "description": "Sito dello studio in spagnolo, inglese e italiano, con il portfolio dei progetti, demo di IA dal vivo e contatti.",
-        "stack": "Next.js · React · TypeScript · next-intl · Claude API · OpenAI API"
+        "tagline": "Studio software",
+        "description": "Sito in due lingue con il chatbot integrato.",
+        "stack": "Next.js · React · TypeScript"
       }
     ],
     "sectionPersonalProjects": "Progetti personali",

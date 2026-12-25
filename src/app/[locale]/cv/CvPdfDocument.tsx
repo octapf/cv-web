@@ -15,9 +15,9 @@ const palette = {
 
 const styles = StyleSheet.create({
   page: {
-    paddingTop: 24,
-    paddingBottom: 20,
-    paddingHorizontal: 34,
+    paddingTop: 20,
+    paddingBottom: 14,
+    paddingHorizontal: 30,
     fontFamily: CV_PDF_REGULAR,
     fontSize: 9.4,
     color: palette.body,
@@ -74,7 +74,7 @@ const styles = StyleSheet.create({
     textDecoration: 'none',
   },
   section: {
-    marginTop: 8,
+    marginTop: 6,
   },
   sectionTitle: {
     fontFamily: CV_PDF_BOLD,
@@ -83,14 +83,14 @@ const styles = StyleSheet.create({
     textTransform: 'uppercase',
     letterSpacing: 0.8,
     paddingBottom: 2,
-    marginBottom: 5,
+    marginBottom: 3,
     borderBottomWidth: 0.75,
     borderBottomColor: palette.rule,
   },
   summary: {
     fontSize: 9.3,
     color: palette.body,
-    lineHeight: 1.42,
+    lineHeight: 1.3,
   },
   summaryEm: {
     fontFamily: CV_PDF_BOLD,
@@ -99,7 +99,7 @@ const styles = StyleSheet.create({
   skillLine: {
     fontSize: 9,
     color: palette.body,
-    lineHeight: 1.4,
+    lineHeight: 1.28,
     marginBottom: 1,
   },
   skillLineTitle: {
@@ -107,7 +107,7 @@ const styles = StyleSheet.create({
     color: palette.text,
   },
   roleBlock: {
-    marginBottom: 6,
+    marginBottom: 4,
   },
   roleBlockCompact: {
     marginBottom: 3,
@@ -116,6 +116,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     justifyContent: 'space-between',
     alignItems: 'flex-start',
+    marginBottom: 1.5,
   },
   roleTitle: {
     fontFamily: CV_PDF_BOLD,
@@ -128,12 +129,6 @@ const styles = StyleSheet.create({
     fontFamily: CV_PDF_BOLD,
     fontSize: 8.9,
     color: palette.muted,
-  },
-  roleCompany: {
-    fontSize: 9,
-    color: palette.muted,
-    marginTop: 1,
-    marginBottom: 2,
   },
   roleCompanyInline: {
     fontFamily: CV_PDF_REGULAR,
@@ -153,7 +148,7 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 9,
     color: palette.body,
-    lineHeight: 1.36,
+    lineHeight: 1.2,
   },
   educationRow: {
     flexDirection: 'row',
@@ -163,7 +158,7 @@ const styles = StyleSheet.create({
     flex: 1,
     fontSize: 9,
     color: palette.body,
-    lineHeight: 1.36,
+    lineHeight: 1.2,
   },
 });
 
@@ -383,10 +378,12 @@ function RoleBlock({ role }: { role: CvPdfRole }) {
   return (
     <View style={styles.roleBlock}>
       <View style={styles.roleTop}>
-        <Text style={styles.roleTitle}>{role.title}</Text>
+        <Text style={styles.roleTitle}>
+          {role.title}
+          <Text style={styles.roleCompanyInline}> · {role.company}</Text>
+        </Text>
         <Text style={styles.roleMeta}>{role.meta}</Text>
       </View>
-      <Text style={styles.roleCompany}>{role.company}</Text>
       {role.bullets.map((b, i) => (
         <View key={i} style={styles.bulletRow}>
           <Text style={styles.bulletDot}>•</Text>

@@ -33,7 +33,6 @@ const GITHUB_URL = 'https://github.com/octapf';
 
 const CV_WHATSAPP_CONTACTS = [
   { e164: '5491139131406', label: '+54 911 3913 1406', ariaKey: 'whatsappArAria' },
-  { e164: '34722696514', label: '+34 722 696 514', ariaKey: 'whatsappAria' },
 ] as const;
 
 const whatsappChatHref = (e164: string) => `https://wa.me/${e164}`;
@@ -165,24 +164,24 @@ const EXPERIENCE_ROLES = [
 
 /** Bullets kept in the PDF (by index, in this order) so it fits on one page; the web page shows all. */
 const PDF_BULLET_INDEXES: Record<(typeof EXPERIENCE_ROLES)[number]['bullets'], number[]> = {
-  roleMiralabBullets: [1, 2, 3],
-  roleDatadopeBullets: [0],
-  roleMinsaitBullets: [0, 1],
-  roleUrbanyBullets: [],
-  roleWorksutBullets: [],
-  roleLetiziaBullets: [],
+  roleMiralabBullets: [0, 1, 2, 3],
+  roleDatadopeBullets: [0, 1, 2, 3],
+  roleMinsaitBullets: [0, 1, 2, 3, 4],
+  roleUrbanyBullets: [0, 1],
+  roleWorksutBullets: [0],
+  roleLetiziaBullets: [0],
   roleSodimacBullets: [],
 };
 
-/** Education lines kept in the PDF: AI engineering, IT Academy and the IB diploma. */
-const PDF_EDUCATION_INDEXES = [0, 1, 5];
+/** Education lines kept in the PDF: IT Academy, Academind and the IB diploma. */
+const PDF_EDUCATION_INDEXES = [0, 1, 4];
 
 const SKILL_KEYS = [
-  ['skillAiTitle', 'skillAiBody'],
   ['skillFrontendTitle', 'skillFrontendBody'],
-  ['skillBackendTitle', 'skillBackendBody'],
-  ['skillTestingTitle', 'skillTestingBody'],
   ['skillToolingTitle', 'skillToolingBody'],
+  ['skillTestingTitle', 'skillTestingBody'],
+  ['skillBackendTitle', 'skillBackendBody'],
+  ['skillAiTitle', 'skillAiBody'],
 ] as const;
 
 export async function generateMetadata({ params }: CvPageProps): Promise<Metadata> {
@@ -210,7 +209,7 @@ export async function generateMetadata({ params }: CvPageProps): Promise<Metadat
           url: `${CV_SITE_URL}/og-cv.png`,
           width: 1200,
           height: 627,
-          alt: 'Octavio Frangipani — Senior Full Stack & Applied AI Engineer',
+          alt: 'Octavio Frangipani — Senior Full Stack Developer',
         },
       ],
     },
