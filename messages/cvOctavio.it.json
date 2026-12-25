@@ -131,13 +131,13 @@
       }
     ],
     "sectionPersonalProjects": "Progetti personali",
-    "personalProjectsIntro": "App mie che ho progettato, sviluppato e pubblicato in autonomia, al di fuori di Miralab.",
+    "personalProjectsIntro": "App mie, al di fuori di Miralab.",
     "personalProjects": [
       {
         "id": "changa",
         "title": "Changa",
         "tagline": "Assistente WhatsApp con IA per artigiani e tecnici",
-        "description": "Preventivi, agenda e schede clienti per chi vive di un mestiere, più un assistente WhatsApp basato sulla Claude API (tool use) che prepara preventivi e consulta l'agenda. 98,5% di accuratezza su una suite di 68 eval a ~0,0002 USD per messaggio. In test chiuso su Google Play.",
+        "description": "Preventivi, agenda e schede clienti per chi vive di un mestiere, più un assistente WhatsApp basato sulla Claude API (tool use) che prepara preventivi e consulta l'agenda. In test chiuso su Google Play.",
         "stack": "Claude API · Expo · React Native · TypeScript · Next.js · Supabase (Postgres, RLS, Auth) · zod · Vitest · Playwright"
       },
       {

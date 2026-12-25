@@ -47,7 +47,6 @@ const MIRALAB_SITE_URL = 'https://miralab.ar';
  */
 const CHANGA_SITE_URL = 'https://changa.frangipani.dev';
 const RIZE_SITE_URL = 'https://rize.frangipani.dev';
-const MATCHPOINT_SITE_URL = 'https://matchpoint.frangipani.dev';
 const TIERRADENTRO_SITE_URL = 'https://tierradentrocimarron.frangipani.dev';
 /** URL pública de este CV (sin barra final). Configurable para dominio propio. */
 const CV_SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL ?? 'https://octapf.github.io/cv-web').replace(
@@ -98,7 +97,6 @@ const PROJECT_ASSETS: Record<
         href: 'https://play.google.com/store/apps/details?id=com.miralab.matchpoint',
         play: true,
       },
-      { label: 'featuredQuickLinkWeb', href: `${MATCHPOINT_SITE_URL}/` },
       { label: 'featuredQuickLinkGithubApp', href: 'https://github.com/octapf/matchpoint' },
       { label: 'featuredQuickLinkGithubWeb', href: 'https://github.com/octapf/matchpoint-web' },
     ],

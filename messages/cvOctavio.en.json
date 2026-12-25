@@ -131,13 +131,13 @@
       }
     ],
     "sectionPersonalProjects": "Personal projects",
-    "personalProjectsIntro": "Apps of my own that I designed, built and shipped independently, outside Miralab.",
+    "personalProjectsIntro": "Apps of my own, outside Miralab.",
     "personalProjects": [
       {
         "id": "changa",
         "title": "Changa",
         "tagline": "AI WhatsApp assistant for tradespeople",
-        "description": "Quotes, scheduling and client records for people who make a living from a trade, plus a WhatsApp assistant on the Claude API (tool use) that drafts quotes and checks the schedule. 98.5% accuracy on a 68-case eval suite at ~US$0.0002 per message. In closed testing on Google Play.",
+        "description": "Quotes, scheduling and client records for people who make a living from a trade, plus a WhatsApp assistant on the Claude API (tool use) that drafts quotes and checks the schedule. In closed testing on Google Play.",
         "stack": "Claude API · Expo · React Native · TypeScript · Next.js · Supabase (Postgres, RLS, Auth) · zod · Vitest · Playwright"
       },
       {
