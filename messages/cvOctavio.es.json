@@ -32,7 +32,7 @@
     "skillFrontendTitle": "Frontend",
     "skillFrontendBody": "React · TypeScript · JavaScript · Next.js · Redux · Zustand · TanStack Query · WebSockets · HTML · CSS · WCAG",
     "skillBackendTitle": "Backend y entrega",
-    "skillBackendBody": "Node.js · APIs REST · PostgreSQL · MongoDB · CI/CD (Jenkins, GitLab CI, GitHub Actions)",
+    "skillBackendBody": "Node.js · APIs REST · PostgreSQL · MongoDB · Docker (básico) · CI/CD (Jenkins, GitLab CI, GitHub Actions)",
     "skillAiTitle": "Desarrollo asistido por IA",
     "skillAiBody": "Claude Code · Cursor · GitHub Copilot",
     "skillTestingTitle": "Testing",
