@@ -19,7 +19,7 @@ type CvPageProps = {
   params: Promise<{ locale: string }>;
 };
 
-const LOCALES = ['es', 'en', 'it'] as const;
+const LOCALES = ['es', 'en'] as const;
 
 export function generateStaticParams() {
   return LOCALES.map((locale) => ({ locale }));
@@ -294,7 +294,7 @@ export default async function CvOctavioFrangipaniPage({ params }: CvPageProps) {
   const skills = SKILL_KEYS.map(([title, body]) => ({ title: t(title), body: t(body) }));
 
   const cvPdfPayload: CvPdfPayload = {
-    pdfLanguage: locale === 'es' ? 'es' : locale === 'it' ? 'it' : 'en',
+    pdfLanguage: locale === 'es' ? 'es' : 'en',
     metaTitle: t('metaTitle'),
     headline: t('headline'),
     headlineStack: t('headlineStack'),
@@ -335,7 +335,6 @@ export default async function CvOctavioFrangipaniPage({ params }: CvPageProps) {
       langSwitchAria={t('langSwitchAria')}
       langEs={t('langEs')}
       langEn={t('langEn')}
-      langIt={t('langIt')}
       pdfLabel={t('pdfDownload')}
       pdfGenerating={t('pdfGenerating')}
       pdfAria={t('pdfAria')}

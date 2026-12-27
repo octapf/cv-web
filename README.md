@@ -3,7 +3,7 @@
 Currículum web de Octavio Frangipani, extraído del sitio de MIRALAB como proyecto independiente.
 
 - Next.js 16 (App Router) + React 19 + TypeScript.
-- `next-intl` para tres idiomas: `/es/cv`, `/en/cv`, `/it/cv` (por defecto `es`).
+- `next-intl` para dos idiomas: `/es/cv`, `/en/cv` (por defecto `es`).
 - Descarga en PDF generada en el navegador con `@react-pdf/renderer`.
 - `/` y `/cv` redirigen a `/es/cv`.
 

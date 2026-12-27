@@ -1,12 +1,11 @@
 {
   "cvOctavio": {
     "metaTitle": "Octavio Frangipani — Senior Full Stack Developer",
-    "siteDescription": "Senior Full Stack Developer (React, TypeScript, Next.js, Node.js). Currículum en español, inglés e italiano.",
+    "siteDescription": "Senior Full Stack Developer (React, TypeScript, Next.js, Node.js). Currículum en español e inglés.",
     "metaDescription": "Senior Full Stack Developer: más de 5 años creando productos web con React, TypeScript, Next.js y Node.js. Desde Buenos Aires (GMT-3), disponible en remoto como contractor, a tiempo parcial o completo.",
     "langSwitchAria": "Idioma de la página",
     "langEs": "ES",
     "langEn": "EN",
-    "langIt": "IT",
     "portfolioLinkAria": "Abrir el portfolio de Miralab en miralab.ar (pestaña nueva)",
     "pdfDownload": "Descargar PDF",
     "pdfGenerating": "Generando…",

@@ -2,7 +2,7 @@ import { redirect } from 'next/navigation';
 import { setRequestLocale } from 'next-intl/server';
 
 export function generateStaticParams() {
-  return [{ locale: 'es' }, { locale: 'en' }, { locale: 'it' }];
+  return [{ locale: 'es' }, { locale: 'en' }];
 }
 
 type LocaleHomeProps = {

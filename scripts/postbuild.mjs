@@ -9,7 +9,7 @@ const page = (target) =>
   `<meta http-equiv="refresh" content="0; url=${target}"><link rel="canonical" href="${target}"></head>` +
   `<body><a href="${target}">Ver el CV</a></body></html>\n`;
 
-const redirects = { '': 'es', cv: 'es', es: 'es', en: 'en', it: 'it' };
+const redirects = { '': 'es', cv: 'es', es: 'es', en: 'en', it: 'en', 'it/cv': 'en' };
 for (const [dir, locale] of Object.entries(redirects)) {
   mkdirSync(join(out, dir), { recursive: true });
   writeFileSync(join(out, dir, 'index.html'), page(`${base}/${locale}/cv/`));
